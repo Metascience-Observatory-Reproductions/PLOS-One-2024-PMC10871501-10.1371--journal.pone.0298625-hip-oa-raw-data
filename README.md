@@ -98,20 +98,20 @@ First and last row of each group, to 6 decimals; `compare.csv` has every pair.
 
 No repo on GitHub shares an author. Sixteen other flagged papers do (all with a King Khalid University affiliation), each with a NumPy legacy normal stream (seed 0 in four, 42 in twelve).
 
-- Related flagged paper (repo `PMC11829552-ra-cervical-proprioception`, local only): Alkhamis BA et al., *J Orthop Surg Res* 2025; 20: 169; shared authors Alkhamis, Alahmari, Koura, Elrefaey, Reddy.
-- Related flagged paper (repo `PMC11907991-hypermobility-lumbar-proprioception`, local only): ALMohiza MA et al., *J Orthop Surg Res* 2025; 20: 285; shared authors Reddy.
-- Related flagged paper (repo `PMC12254988-acl-physical-therapy`, local only): Alqahtani TA et al., *J Orthop Surg Res* 2025; 20: 644; shared authors Reddy.
+- Related flagged paper (repo `JOrthopSurgRes-2025-PMC11829552-10.1186--s13018-025-05572-y-ra-cervical-proprioception`, local only): Alkhamis BA et al., *J Orthop Surg Res* 2025; 20: 169; shared authors Alkhamis, Alahmari, Koura, Elrefaey, Reddy.
+- Related flagged paper (repo `JOrthopSurgRes-2025-PMC11907991-10.1186--s13018-025-05683-6-hypermobility-lumbar-proprioception`, local only): ALMohiza MA et al., *J Orthop Surg Res* 2025; 20: 285; shared authors Reddy.
+- Related flagged paper (repo `JOrthopSurgRes-2025-PMC12254988-10.1186--s13018-025-06054-x-acl-physical-therapy`, local only): Alqahtani TA et al., *J Orthop Surg Res* 2025; 20: 644; shared authors Reddy.
 - Related flagged paper (no reproduction repo yet): Anand S et al., *PLOS One* 2025; 20(6): e0323457; shared authors Mukherjee, Koura, Reddy.
 - Related flagged paper (no reproduction repo yet): Kandakurti PK et al., *Front Bioeng Biotechnol* 2025; 13: 1622679; shared authors Reddy, Alkhamis, Koura, Mukherjee.
-- Related flagged paper (repo `PMC13066311-tka-asymmetry-raw-data`, local only): Koura GM et al., *Front Med* 2026; 13: 1760680; shared authors Koura, Reddy.
+- Related flagged paper (repo `FrontMed-2026-PMC13066311-10.3389--fmed.2026.1760680-tka-asymmetry-raw-data`, local only): Koura GM et al., *Front Med* 2026; 13: 1760680; shared authors Koura, Reddy.
 - Related flagged paper (no reproduction repo yet): Kardm SM et al., *Front Aging Neurosci* 2025; 17: 1615399; shared authors Alkhamis, Reddy.
 - Related flagged paper (no reproduction repo yet): Alshahrani MS et al., *Front Aging Neurosci* 2025; 17: 1656854; shared authors Alshahrani, Reddy.
 - Related flagged paper (no reproduction repo yet): Alahmari KA et al., *Front Neurol* 2025; 16: 1524324; shared authors Alahmari.
-- Related flagged paper (repo `PMC12133549-tdcs-parkinsonism`, local only): Reddy RS et al., *Front Neurol* 2025; 16: 1601778; shared authors Reddy.
+- Related flagged paper (repo `FrontNeurol-2025-PMC12133549-10.3389--fneur.2025.1601778-tdcs-parkinsonism`, local only): Reddy RS et al., *Front Neurol* 2025; 16: 1601778; shared authors Reddy.
 - Related flagged paper (no reproduction repo yet): Koura G et al., *Front Pediatr* 2025; 13: 1595125; shared authors Koura, Reddy, Alshahrani.
 - Related flagged paper (no reproduction repo yet): Alkhamis BA et al., *Front Psychiatry* 2025; 16: 1610894; shared authors Alkhamis, Elrefaey, Alahmari, Alshahrani, Koura, Mukherjee, Reddy.
 - Related flagged paper (no reproduction repo yet): Reddy RS et al., *Front Public Health* 2024; 12: 1415882; shared authors Reddy, Alahmari, Alshahrani, Alkhamis, Elrefaey, Koura, Mukherjee.
-- Related flagged paper (repo `PMC11782224-clbp-posture-demographics`, local only): Alshahrani A et al., *Front Public Health* 2025; 13: 1497079; shared authors Reddy.
+- Related flagged paper (repo `FrontPublicHealth-2025-PMC11782224-10.3389--fpubh.2025.1497079-clbp-posture-demographics`, local only): Alshahrani A et al., *Front Public Health* 2025; 13: 1497079; shared authors Reddy.
 - Related flagged paper (no reproduction repo yet): Reddy RS et al., *PeerJ* 2024; 12: e17630; shared authors Reddy, Alshahrani, Alkhamis, Koura, Mukherjee.
 - Related flagged paper (no reproduction repo yet): Reddy RS et al., *PeerJ* 2025; 13: e20372; shared authors Reddy, Alshahrani, Alkhamis, Koura, Mukherjee.
 
