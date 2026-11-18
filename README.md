@@ -11,6 +11,10 @@
 
 Alkhamis B. A., Reddy R. S., Alahmari K. A., Alshahrani M. S., Koura G. M., Ali O. I., Mukherjee D., Elrefaey B. H. "Balancing act: Unraveling the link between muscle strength, proprioception, and stability in unilateral hip osteoarthritis." *PLOS ONE* 2024; 19(2): e0298625, published 16 February 2024. [doi:10.1371/journal.pone.0298625](https://doi.org/10.1371/journal.pone.0298625) · [Europe PMC](https://europepmc.org/article/PMC/PMC10871501).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The only data file is **S1 Raw data (XLSX)** (`pone.0298625.s001.xlsx`, sheet `Sheet1`, transcribed in `s001_raw_data.csv`), with no further caption. Its 14 columns hold age, gender, BMI, VAS pain, HOOS, three hip strengths, two joint reposition sense (JRS) errors, Berg Balance Scale (BBS) and Timed Up and Go (TUG); VAS and HOOS are empty for controls.
@@ -195,7 +199,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This research was funded by King Khalid University, grant number: GRP/193/44."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
