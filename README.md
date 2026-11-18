@@ -30,18 +30,41 @@ What the paper says about the participants and data:
 ```python
 import numpy as np
 np.random.seed(0)
-np.random.normal(size=372)                          # positions 0-371: not in the workbook
-age_oa  = np.random.normal(68.1, 4.5, 62)           # Table 1, hip OA (372-433)
-bmi_oa  = np.random.normal(26.4, 3.3, 62)           # then 434-619:
-vas_oa  = np.random.normal(54.76, 11.18, 62)        #   VAS pain, HOOS
-hoos_oa = np.random.normal(60.8, 9.7, 62)
-age_ctl = np.random.normal(65.7, 3.9, 62)           # Table 1, asymptomatic (620-681)
-bmi_ctl = np.random.normal(25.8, 3.1, 62)           # (682-743)
-np.random.normal(size=1736)                         # positions 744-2479: not in the workbook
-flex_oa = np.random.normal(11.68, 2.98, 62)         # Table 2, hip OA column; 7 rows in order (2480-2913)
-# ... extensors, abductors, JRS flexion, JRS abduction, BBS, TUG
-flex_ctl = flex_oa + np.random.normal(4.25, 0.12, 62)   # Table 2 "Mean Difference" (2914-3347)
-jrsf_ctl = jrsf_oa - np.random.normal(2.97, 0.98, 62)   # ... same for the other 6 rows
+N = 62                                                    # participants per group
+np.random.normal(size=372)                                # positions 0-371: not in the workbook
+# Table 1: columns drawn directly as normal(mean, sd, 62)
+age_oa  = np.random.normal(68.1, 4.5, N)                 # Age, hip OA (372-433)
+bmi_oa  = np.random.normal(26.4, 3.3, N)                 # BMI, hip OA (434-495)
+vas_oa  = np.random.normal(54.76, 11.18, N)              # VAS pain score, hip OA (496-557)
+hoos_oa = np.random.normal(60.8, 9.7, N)                 # HOOS, hip OA (558-619)
+age_ctl = np.random.normal(65.7, 3.9, N)                 # Age, asymptomatic (620-681)
+bmi_ctl = np.random.normal(25.8, 3.1, N)                 # BMI, asymptomatic (682-743)
+np.random.normal(size=1736)                               # positions 744-2479: not in the workbook
+# Table 2, hip OA column
+flex_oa = np.random.normal(11.68, 2.98, N)               # Hip Flexors Strength (2480-2541)
+ext_oa  = np.random.normal(10.24, 3.22, N)               # Hip Extensors Strength (2542-2603)
+abd_oa  = np.random.normal(9.34, 3.98, N)                # Hip Abductors Strength (2604-2665)
+jrsf_oa = np.random.normal(4.96, 1.09, N)                # Hip JRS in Flexion (2666-2727)
+jrsa_oa = np.random.normal(5.67, 1.88, N)                # Hip JRS in Abduction (2728-2789)
+bbs_oa  = np.random.normal(39.43, 6.34, N)               # BBS Score (2790-2851)
+tug_oa  = np.random.normal(10.98, 3.34, N)               # TUG Score (2852-2913)
+# Table 2, asymptomatic column = hip OA value of the same row +/- a "Mean Difference" draw
+flex_ctl = flex_oa + np.random.normal(4.25, 0.12, N)     # Hip Flexors Strength (2914-2975)
+ext_ctl  = ext_oa  + np.random.normal(3.11, 0.11, N)     # Hip Extensors Strength (2976-3037)
+abd_ctl  = abd_oa  + np.random.normal(3.98, 0.09, N)     # Hip Abductors Strength (3038-3099)
+jrsf_ctl = jrsf_oa - np.random.normal(2.97, 0.98, N)     # Hip JRS in Flexion (3100-3161)
+jrsa_ctl = jrsa_oa - np.random.normal(2.89, 1.08, N)     # Hip JRS in Abduction (3162-3223)
+bbs_ctl  = bbs_oa  - np.random.normal(11.34, 3.01, N)    # BBS Score (3224-3285)
+tug_ctl  = tug_oa  - np.random.normal(3.34, 0.98, N)     # TUG Score (3286-3347)
+columns = {                                               # sheet columns, hip OA rows then asymptomatic rows
+    "Age (years)": np.r_[age_oa, age_ctl], "BMI (Kg/m2)": np.r_[bmi_oa, bmi_ctl],
+    "VAS pain score (0–100 mm)": vas_oa, "HOOS (0–100 score)": hoos_oa,
+    "Hip Flexors Strength (Kgf)": np.r_[flex_oa, flex_ctl], "Hip Extensors Strength (Kgf)": np.r_[ext_oa, ext_ctl],
+    "Hip Abductors Strength (Kgf)": np.r_[abd_oa, abd_ctl], "Hip JRS in Flexion (°)": np.r_[jrsf_oa, jrsf_ctl],
+    "Hip JRS in Abduction (°)": np.r_[jrsa_oa, jrsa_ctl], "BBS Score": np.r_[bbs_oa, bbs_ctl],
+    "TUG Score": np.r_[tug_oa, tug_ctl]}
+for name, values in columns.items():
+    print(name, np.round(values[:3], 2))
 ```
 
 - **Directly drawn: 806 of 806 cells.** Age and BMI (both groups), VAS and HOOS (hip OA) and the seven hip OA outcome columns, each `normal(mean, sd, 62)` with the printed mean and SD.
